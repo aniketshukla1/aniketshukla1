@@ -1,43 +1,8 @@
 {
   "username": "aniketshukla1",
-  "generated_on": "2026-12-05",
+  "generated_on": "2026-12-06",
   "source": "https://github.com/users/aniketshukla1/contributions",
   "days": [
-    {
-      "date": "2025-11-30",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-01",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-02",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-03",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-04",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-05",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-06",
-      "count": 0,
-      "level": 0
-    },
     {
       "date": "2025-12-07",
       "count": 0,
@@ -981,7 +946,7 @@
     {
       "date": "2026-06-13",
       "count": 13,
-      "level": 2
+      "level": 3
     },
     {
       "date": "2026-06-14",
@@ -1001,7 +966,7 @@
     {
       "date": "2026-06-17",
       "count": 19,
-      "level": 3
+      "level": 4
     },
     {
       "date": "2026-06-18",
@@ -1231,7 +1196,7 @@
     {
       "date": "2026-08-02",
       "count": 19,
-      "level": 3
+      "level": 4
     },
     {
       "date": "2026-08-03",
@@ -1371,7 +1336,7 @@
     {
       "date": "2026-08-30",
       "count": 13,
-      "level": 2
+      "level": 3
     },
     {
       "date": "2026-08-31",
@@ -1436,7 +1401,7 @@
     {
       "date": "2026-09-12",
       "count": 13,
-      "level": 2
+      "level": 3
     },
     {
       "date": "2026-09-13",
@@ -1471,7 +1436,7 @@
     {
       "date": "2026-09-19",
       "count": 13,
-      "level": 2
+      "level": 3
     },
     {
       "date": "2026-09-20",
@@ -1661,7 +1626,7 @@
     {
       "date": "2026-10-27",
       "count": 19,
-      "level": 3
+      "level": 4
     },
     {
       "date": "2026-10-28",
@@ -1855,6 +1820,11 @@
     },
     {
       "date": "2026-12-05",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-12-06",
       "count": 0,
       "level": 0
     }
